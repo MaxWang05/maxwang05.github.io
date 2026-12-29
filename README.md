@@ -13,17 +13,15 @@ Information Systems at TUM, Munich.
 
 ## What you will find
 
-This repository holds my personal website. It tells my story in two ways:
+This repository holds my personal website. Everything is on one page, you only need to scroll:
 
-- **[In a nutshell](https://maxwang05.github.io/#nutshell):** experience and education on one page
-- **[As a journey](https://maxwang05.github.io/#journey):** 11 stations on an interactive globe, from Munich back to Fuzhou
-
-It also shows [things I've built](https://maxwang05.github.io/#built), such as an agentic operating system for a consulting company and a low-cost apparatus that releases stored hydrogen.
+- **[My profile](https://maxwang05.github.io/#profile):** eleven stations from today back to China, as photos or [in a nutshell](https://maxwang05.github.io/#nutshell)
+- **[What I'm building now](https://maxwang05.github.io/#now):** SF meets SF, an online interview series with German founders in the US
+- **[Things I've built](https://maxwang05.github.io/#built):** an [operational layer of AI agents](https://maxwang05.github.io/#milbo), a [low-cost apparatus that releases stored hydrogen](https://maxwang05.github.io/#hydrogen) and the [go-to-market for a personal AI agent](https://maxwang05.github.io/#elaria)
 
 ## How it is built
 
 - Plain HTML, CSS and JavaScript, no framework
-- Globe drawn with WebGL 2, with routes and places on a 2D canvas on top
 - Images, fonts and code packed into a single `index.html` by a small Python script
 - No cookies, no tracking, hosted on GitHub Pages
 
